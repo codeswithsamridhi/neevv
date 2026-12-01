@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: NEEV
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: DATA_MODE
+        value: live
+      - key: CACHE_TTL_HOURS
+        value: "72"
+      - key: MAX_SCRAPES_PER_ANALYSIS
+        value: "3"
+      - key: SCRAPINGDOG_API_KEY
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GROQ_API_KEY
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true

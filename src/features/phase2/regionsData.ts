@@ -1,0 +1,132 @@
+export const THEME_GROUPS = [
+  {
+    group: 'Indian & Cultural Identity',
+    options: [
+      'Sanskrit / Indian Root',
+      'Modern Hinglish & Relatable',
+      'Royal Heritage & Craft',
+      'Desi Vernacular & Hyperlocal',
+    ],
+  },
+  {
+    group: 'Tech, SaaS & Global Venture',
+    options: [
+      'Clean B2B Tech',
+      'Autonomous AI & Futuristic',
+      'Minimalist Luxury',
+      'Bold & Disruptive',
+      'Trustworthy FinTech / Institutional',
+      'Playful Gen-Z / D2C',
+    ],
+  },
+];
+
+export const AUDIENCE_GROUPS = [
+  {
+    group: 'Business & B2B Buyers',
+    options: [
+      'Indian SMBs & Kirana / Retail Merchants',
+      'Startup Founders & Solo Builders',
+      'Enterprise CTOs & Engineering Teams',
+      'CA / Legal / Compliance Firms',
+      'D2C Brands & E-commerce Sellers',
+      'Healthcare Clinics & Diagnostic Labs',
+    ],
+  },
+  {
+    group: 'Consumer & Creator Segments',
+    options: [
+      'Gen-Z & College Students (18-24)',
+      'Working Millennials & Urban Families',
+      'Tier-2 / Tier-3 City Value Buyers',
+      'Content Creators & Freelancers',
+      'High-Net-Worth / Luxury Buyers',
+    ],
+  },
+];
+
+export const DOMAIN_OPTIONS = [
+  '.in (India Primary)',
+  '.com (Global Standard)',
+  '.ai (AI & Tech)',
+  '.co.in (Indian Commercial)',
+  '.co (Modern Startup)',
+  '.io (Developer / SaaS)',
+  '.app (Mobile & Web Apps)',
+  '.store (E-commerce / D2C)',
+  '.tech (DeepTech)',
+  '.org (Community / Non-Profit)',
+];
+
+export const REGION_GROUPS = [
+  {
+    group: 'India — National & Startup Hubs',
+    options: [
+      'India (MCA + DPIIT Startup India)',
+      'Bengaluru, Karnataka (India)',
+      'Mumbai / Pune, Maharashtra (India)',
+      'Delhi NCR / Gurugram / Noida (India)',
+      'Jaipur, Rajasthan (India)',
+      'Hyderabad, Telangana (India)',
+      'Chennai, Tamil Nadu (India)',
+      'Ahmedabad / GIFT City, Gujarat (India)',
+      'Kolkata, West Bengal (India)',
+    ],
+  },
+  {
+    group: 'India — All Other States & Union Territories',
+    options: [
+      'Andhra Pradesh (India)',
+      'Arunachal Pradesh (India)',
+      'Assam (India)',
+      'Bihar (India)',
+      'Chandigarh (India)',
+      'Chhattisgarh (India)',
+      'Goa (India)',
+      'Gujarat (India)',
+      'Haryana (India)',
+      'Himachal Pradesh (India)',
+      'Jammu & Kashmir (India)',
+      'Jharkhand (India)',
+      'Karnataka (India)',
+      'Kerala (India)',
+      'Madhya Pradesh (India)',
+      'Maharashtra (India)',
+      'Manipur (India)',
+      'Meghalaya (India)',
+      'Mizoram (India)',
+      'Nagaland (India)',
+      'Odisha (India)',
+      'Puducherry (India)',
+      'Punjab (India)',
+      'Rajasthan (India)',
+      'Sikkim (India)',
+      'Tamil Nadu (India)',
+      'Telangana (India)',
+      'Tripura (India)',
+      'Uttar Pradesh (India)',
+      'Uttarakhand (India)',
+      'West Bengal (India)',
+    ],
+  },
+  {
+    group: 'Global Venture & Incorporation Hubs',
+    options: [
+      'United States — Delaware C-Corp',
+      'United States — Wyoming LLC',
+      'United States — California / Silicon Valley',
+      'United Kingdom (Companies House)',
+      'Singapore (ACRA)',
+      'UAE — Dubai (DIFC / Free Zone)',
+      'European Union — Estonia e-Residency',
+      'Germany (GmbH)',
+      'France (SAS)',
+      'Netherlands (BV)',
+      'Canada (Federal / Ontario)',
+      'Australia (ASIC Pty Ltd)',
+      'Japan (KK / GK)',
+      'Saudi Arabia (MISA)',
+      'Global / Remote-First Multi-Region',
+    ],
+  },
+];

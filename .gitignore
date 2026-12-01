@@ -1,0 +1,24 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# Dependencies & Build
+node_modules
+dist
+dist-ssr
+*.local
+
+# Environment Secrets & Local DB (NEVER COMMIT!)
+.env
+.env.*
+!.env.example
+.npmrc
+server/.env
+server/neev.db
+server/__pycache__
+**/__pycache__/
+*.pyc
+.venv/
+venv/
